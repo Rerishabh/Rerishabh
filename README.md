@@ -7,3 +7,5 @@
 # 📊 GitHub Stats:
 ![](https://streak-stats.demolab.com/?user=Rerishabh&theme=default_repocard&hide_border=false)<br/>
 <img width="490" height="165" src="https://github-readme-stats.vercel.app/api?username=Rerishabh&show_icons=true&hide_border=false&line_height=20&title_color=f69673&icon_color=1b93c9&show_owner=true"/>
+
+![](./profile-3d-contrib/profile-green-animate.svg)
